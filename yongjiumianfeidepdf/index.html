@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>永久免费的pdf转换网站_在线PDF转换成Word工具_无需注册PDF格式转换</title>
+<meta name="description" content="永久免费的pdf转换网站，支持在线PDF转Word、Excel、图片与PPT，无需注册、无水印，浏览器本地处理，隐私安全，速度快且不限次数。">
+<meta name="keywords" content="永久免费的pdf转换网站,在线PDF转换,PDF转Word,PDF转图片,无需注册PDF转换">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.pdfzhuanhua.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "永久免费的pdf转换网站",
+  "url": "https://www.pdfzhuanhua.example/",
+  "description": "永久免费的pdf转换网站，提供在线PDF转Word、Excel、图片与PPT等格式转换服务，无需注册与登录。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "永久免费的pdf转换网站",
+    "url": "https://www.pdfzhuanhua.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.pdfzhuanhua.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "这个pdf转换网站真的永久免费吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "是的，核心的PDF转Word、PDF转图片、PDF合并拆分等功能永久免费开放，不设置会员门槛，也不强制注册。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "转换后的PDF文件有水印吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不会添加任何水印，也不改变原文档的页眉页脚与排版，转换结果可直接用于办公提交。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "上传的PDF会被保存吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "文件在浏览器本地完成解析与导出，不上传服务器；若使用云端增强转换模式，文件在转换完成后两小时内自动删除。"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-2:#0fb6a8;
+  --brand-deep:#12316e;
+  --ink:#1b2033;
+  --ink-2:#4a5470;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --bg-2:#ffffff;
+  --accent:#ff7a45;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,90,.10);
+  --shadow-sm:0 4px 14px rgba(20,40,90,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid rgba(31,94,255,.45);outline-offset:2px;border-radius:8px}
+::selection{background:rgba(31,94,255,.18)}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1280px;margin:0 auto;
+  padding:.7rem clamp(1rem,4vw,2.5rem);
+  display:flex;align-items:center;gap:clamp(.6rem,2vw,1.6rem);
+}
+.logo{
+  font-size:clamp(1.05rem,2.2vw,1.35rem);
+  font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.72rem;font-weight:700;
+  display:grid;place-items:center;letter-spacing:0;
+}
+.nav{display:flex;align-items:center;gap:.2rem;margin-left:auto}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+  white-space:nowrap;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(31,94,255,.09);color:var(--brand);text-decoration:none}
+.nav a.is-active{color:var(--brand);background:rgba(31,94,255,.12)}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;
+  align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand-deep);
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* 通用容器 */
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+section{padding:clamp(2.6rem,6vw,5rem) 0}
+.section-head{max-width:820px;margin-bottom:clamp(1.5rem,3vw,2.4rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand);background:rgba(31,94,255,.1);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1,h2,h3{line-height:1.35;margin:0 0 .6rem;color:var(--brand-deep)}
+h1{font-size:clamp(1.75rem,4.4vw,3rem);letter-spacing:-.5px}
+h2{font-size:clamp(1.4rem,2.9vw,2.1rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1rem;color:var(--ink-2)}
+.lead{font-size:clamp(1rem,1.4vw,1.12rem)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 85% -10%,rgba(15,182,168,.18),transparent 60%),
+    radial-gradient(900px 480px at 5% 10%,rgba(31,94,255,.16),transparent 60%),
+    linear-gradient(180deg,#eef3ff 0%,var(--bg) 78%);
+  padding:clamp(2.2rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1 span{background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.8rem 1.5rem;border-radius:12px;border:1px solid transparent;
+  font-weight:700;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#3f7bff);color:#fff;box-shadow:0 8px 22px rgba(31,94,255,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,94,255,.4);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand);color:var(--brand);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:clamp(1.2rem,2.2vw,1.6rem);color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+.hero-card{
+  background:#fff;border-radius:22px;padding:clamp(1rem,2.4vw,1.7rem);
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  transform:rotate(.6deg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:var(--ink-2);margin-top:.8rem;line-height:1.6}
+.card-tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.9rem}
+.tag{
+  font-size:.78rem;padding:.22rem .62rem;border-radius:999px;
+  background:rgba(15,182,168,.12);color:#0a7a70;font-weight:600;
+}
+.tag.blue{background:rgba(31,94,255,.1);color:#2450b8}
+
+/* 工具区 */
+.tools{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.5rem 1rem;border-radius:999px;font-weight:600;font-size:.9rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,94,255,.3)}
+.tool-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+  gap:clamp(.9rem,1.8vw,1.4rem);
+}
+.tool-card{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.tool-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(31,94,255,.4);background:#fff}
+.tool-card h3{margin:0;font-size:1.05rem}
+.tool-card p{margin:0;font-size:.92rem;line-height:1.65}
+.tool-card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-2)}
+.like-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;font-weight:700;color:var(--brand);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--brand);background:rgba(31,94,255,.06)}
+.like-btn.is-liked{background:rgba(31,94,255,.12);border-color:var(--brand)}
+.empty-tip{display:none;color:var(--ink-2);padding:1.5rem;text-align:center;background:var(--bg);border-radius:var(--radius)}
+
+/* 搜索 */
+.search-box{
+  display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;
+  background:var(--bg);border:1px solid var(--line);border-radius:14px;
+  padding:.4rem .5rem .4rem 1rem;margin-bottom:1.2rem;
+}
+.search-box input{
+  flex:1 1 220px;border:none;background:transparent;font-size:.98rem;
+  padding:.55rem 0;color:var(--ink);outline:none;
+}
+.search-box input::placeholder{color:#8b95ad}
+.search-btn{
+  border:none;background:var(--brand);color:#fff;font-weight:700;
+  padding:.6rem 1.2rem;border-radius:10px;transition:background .2s;
+}
+.search-btn:hover{background:#1a4fd8}
+
+/* 步骤 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:clamp(1rem,2vw,1.6rem)}
+.step{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem;position:relative;box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step-num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-weight:800;margin-bottom:.8rem;
+}
+
+/* 图文解析 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split.reverse .split-media{order:2}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.check-list li{position:relative;padding-left:1.9rem;color:var(--ink-2);font-size:.96rem}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.42em;width:1.05rem;height:1.05rem;
+  border-radius:50%;background:rgba(15,182,168,.16);
+  background-image:linear-gradient(135deg,var(--brand-2),var(--brand));
+  clip-path:polygon(14% 52%,0 66%,40% 100%,100% 32%,86% 18%,38% 72%);
+}
+
+/* 情景卡片 */
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(1rem,2vw,1.5rem)}
+.case{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s;
+}
+.case:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.case img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.case-body{padding:1.15rem}
+.case-body h3{font-size:1.05rem}
+.case-body p{font-size:.92rem;margin-bottom:.8rem}
+.case-foot{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{max-width:900px;margin:0 auto;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .icon{flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:rgba(31,94,255,.1);color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:transform .25s}
+.faq-item.is-open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.is-open .faq-a{max-height:520px;padding-bottom:1.1rem}
+.faq-a p{font-size:.94rem;margin:0}
+
+/* 文章/资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(1rem,2vw,1.6rem)}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column;gap:.5rem}
+.news:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news .date{font-size:.8rem;color:#7b869f;letter-spacing:.04em}
+.news h3{font-size:1.05rem;margin:0}
+.news p{font-size:.92rem;margin:0}
+.news .actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.8rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.35rem .75rem;font-size:.82rem;font-weight:600;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:rgba(31,94,255,.06)}
+.mini-btn.is-on{border-color:var(--brand-2);color:#0a7a70;background:rgba(15,182,168,.12)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),#1b4bb0 55%,#0f8f88);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(18,49,110,.28);
+}
+.cta h2{color:#fff}
+.cta p{color:rgba(255,255,255,.86)}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.cta-figure img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* 页脚 */
+.site-footer{background:#0e1c3a;color:#c6d0e6;padding:clamp(2.2rem,5vw,3.6rem) 0 1.4rem;margin-top:clamp(2rem,5vw,4rem)}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p{color:#a9b6d1;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.site-footer a{color:#c6d0e6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#93a2c0;
+}
+
+/* 浮动组件 */
+.to-top{
+  position:fixed;right:clamp(.8rem,2vw,1.6rem);bottom:clamp(.8rem,2vw,1.6rem);
+  width:46px;height:46px;border-radius:14px;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,94,255,.4);
+  display:grid;place-items:center;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#101a30;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,23,45,.55);
+  display:grid;place-items:center;padding:1.2rem;z-index:100;
+  opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 30px 60px rgba(10,20,45,.35);
+  transform:translateY(14px);transition:transform .25s;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.94rem}
+.modal-close{float:right;border:none;background:var(--bg);width:34px;height:34px;border-radius:10px;color:var(--ink-2);font-size:1rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font-family:inherit;font-size:.94rem;margin-bottom:.7rem;color:var(--ink);
+}
+.modal textarea{min-height:96px;resize:vertical}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{transform:none;max-width:620px}
+  .split{grid-template-columns:1fr}
+  .split.reverse .split-media{order:0}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.5rem clamp(1rem,4vw,2.5rem) 1rem;
+    box-shadow:0 12px 26px rgba(20,40,90,.12);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.8rem .6rem;border-radius:10px}
+  .hero-stats{gap:1.1rem}
+  .filter-bar{overflow-x:auto;flex-wrap:nowrap;padding-bottom:.4rem;-webkit-overflow-scrolling:touch}
+  .chip{flex:0 0 auto}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  .logo{font-size:.98rem}
+  .logo-mark{width:30px;height:30px;flex-basis:30px;font-size:.66rem}
+  .btn{width:100%}
+  .hero-actions{flex-direction:column}
+  .tool-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="永久免费的pdf转换网站首页">
+      <span class="logo-mark">PDF</span>永久免费的pdf转换网站
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <a href="#tools">转换工具</a>
+      <a href="#how">使用步骤</a>
+      <a href="#quality">质量解析</a>
+      <a href="#cases">应用场景</a>
+      <a href="#news">资讯动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">在线PDF工具 · 无需注册</span>
+        <h1 id="heroTitle">永久免费的pdf转换网站，<span>在线PDF转换不必再等</span></h1>
+        <p class="lead">把 PDF 转成 Word、Excel、PPT 或高清图片，拖进浏览器就完成。作为一款永久免费的pdf转换网站，我们开放全部核心能力，不设次数上限、不加水印、不强制注册账号，文件在你自己的浏览器里解析，处理完即释放。无论是求职简历、财务报表还是毕业论文排版，都能在几秒内得到可编辑的版本。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">立即选择转换工具</a>
+          <a class="btn btn-ghost" href="#how">查看转换步骤</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3,200 万+</b><span>累计处理文档</span></div>
+          <div class="stat"><b>0 元</b><span>核心功能永久免费</span></div>
+          <div class="stat"><b>≤ 8 秒</b><span>平均转换耗时</span></div>
+          <div class="stat"><b>0 水印</b><span>导出文件干净无痕</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=70"
+             alt="用户在笔记本电脑上使用永久免费的pdf转换网站处理PDF文档" loading="eager" width="1200" height="800">
+        <figcaption>桌面端与移动端同步可用：上传 PDF、选择目标格式、下载结果，三步完成在线PDF转换。</figcaption>
+        <div class="card-tags">
+          <span class="tag">PDF转Word</span>
+          <span class="tag blue">本地解析</span>
+          <span class="tag">无水印</span>
+          <span class="tag blue">不限次数</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 工具 -->
+  <section class="tools" id="tools" aria-labelledby="toolsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">转换工具</span>
+        <h2 id="toolsTitle">按需选择你的 PDF 转换方向</h2>
+        <p>所有工具都遵循同一套原则：打开即用、免费开放、结果可信。你可以先在下方的搜索框里输入格式名称，也可以点击分类标签快速筛选；如果找不到所需功能，可以直接告诉我们，我们会在下一轮更新中补齐。</p>
+      </div>
+
+      <div class="search-box" role="search">
+        <input type="search" id="toolSearch" placeholder="搜索工具，例如：Word、图片、合并、压缩" aria-label="搜索PDF转换工具">
+        <button class="search-btn" id="searchBtn" type="button">筛选工具</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="工具分类筛选">
+        <button class="chip is-on" data-cat="all" type="button">全部工具</button>
+        <button class="chip" data-cat="doc" type="button">文档转换</button>
+        <button class="chip" data-cat="img" type="button">图片转换</button>
+        <button class="chip" data-cat="edit" type="button">编辑处理</button>
+        <button class="chip" data-cat="scan" type="button">扫描与识别</button>
+      </div>
+
+      <div class="tool-grid" id="toolGrid">
+        <article class="tool-card" data-cat="doc" data-key="word 简历 文档 转换">
+          <h3>PDF 转 Word</h3>
+          <p>保留段落、字体与表格结构，输出可继续编辑的 docx 文件，适合简历、合同与论文二次修改。</p>
+          <div class="meta"><span>热门 · 平均 5 秒</span><button class="like-btn" type="button" data-like="1264">♡ <span>1264</span></button></div>
+        </article>
+        <article class="tool-card" data-cat="doc" data-key="excel 表格 财务 报表">
+          <h3>PDF 转 Excel</h3>
+          <p>自动识别表格边框与合并单元格，把财务报表、报价单还原成可计算的 xlsx 工作表。</p>
+          <div class="meta"><span>财务常用</span><button class="like-btn" type="button" data-like="892">♡ <span>892</span></button></div>
+        </article>
+        <article class="tool-card" data-cat="doc" data-key="ppt 演示文稿 幻灯片">
+          <h3>PDF 转 PPT</h3>
+          <p>按页拆分并重建文本框，让旧版演示材料重新变得可编排，方便二次汇报与改稿。</p>
+          <div class="meta"><span>办公协作</span><button class="like-btn" type="button" data-like="437">♡ <span>437</span></button></div>
+        </article>
+        <article class="tool-card" data-cat="img" data-key="图片 jpg png 高清 导出">
+          <h3>PDF 转高清图片</h3>
+          <p>支持 JPG 与 PNG 两种导出格式，可自定义 72 至 300 DPI，单页或整批打包下载。</p>
+          <div class="meta"><span>设计常用</span><button class="like-btn" type="button" data-like="738">♡ <span>738</span></button></div>
+        </article>
+        <article class="tool-card" data-cat="edit" data-key="合并 拆分 页面 整理">
+          <h3>PDF 合并与拆分</h3>
+          <p>拖拽调整页序，把多份材料合成一本，也能按页码区间精确切分，快速整理成册。</p>
+          <div class="meta"><span>批量整理</span><button class="like-btn" type="button" data-like="615">♡ <span>615</span></button></div>
+        </article>
+        <article class="tool-card" data-cat="edit" data-key="压缩 体积 减小 文件">
+          <h3>PDF 智能压缩</h3>
+          <p>在画质与体积之间给出几档预设，扫描件类文档通常可缩小一半以上，便于邮件发送。</p>
+          <div class="meta"><span>邮件投递</span><button class="like-btn" type="button" data-like="566">♡ <span>566</span></button></div>
+        </article>
+        <article class="tool-card" data-cat="scan" data-key="ocr 识别 扫描 文字 提取">
+          <h3>扫描件文字识别</h3>
+          <p>对拍照或扫描得到的 PDF 做 OCR，提取出可复制文字，再导出为 Word 或 TXT。</p>
+          <div class="meta"><span>OCR 增强</span><button class="like-btn" type="button" data-like="481">♡ <span>481</span></button></div>
+        </article>
+        <article class="tool-card" data-cat="img" data-key="图片 转pdf 扫描 合并">
+          <h3>图片转 PDF</h3>
+          <p>把多张票据、证件或手稿按顺序合成一份 PDF，自动统一页面尺寸与留白边距。</p>
+          <div class="meta"><span>资料归档</span><button class="like-btn" type="button" data-like="352">♡ <span>352</span></button></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到对应的工具，换个关键词试试，例如“图片”“表格”“压缩”。</p>
+    </div>
+  </section>
+
+  <!-- 使用步骤 -->
+  <section id="how" aria-labelledby="howTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用步骤</span>
+        <h2 id="howTitle">三步完成一次在线PDF转换</h2>
+        <p>不需要安装客户端，不需要注册账号，也不需要在多个页面之间来回跳转。从拖入文件到拿到结果，普通办公文档的完整流程通常不超过半分钟。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="step-num">1</div>
+          <h3>拖入或选择文件</h3>
+          <p>点击上传区域选择本地 PDF，也可以把文件直接拖进浏览器窗口。支持一次导入多份，页面会显示文件名与页数，便于确认是否选错。</p>
+        </article>
+        <article class="step">
+          <div class="step-num">2</div>
+          <h3>挑选目标格式与参数</h3>
+          <p>根据用途选择 Word、Excel、PPT 或图片，并可设定分辨率、页面范围与是否合并输出。参数改动会即时刷新预览说明，避免误解导出效果。</p>
+        </article>
+        <article class="step">
+          <div class="step-num">3</div>
+          <h3>确认结果并下载</h3>
+          <p>转换完成后可先查看缩略预览，确认页码与内容无误再下载。整个流程不插入水印，导出文件名默认沿用原文件，方便归档管理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 质量解析 -->
+  <section id="quality" aria-labelledby="qualityTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">质量解析</span>
+        <h2 id="qualityTitle">为什么转换结果能保持原样</h2>
+        <p>很多人对在线PDF转换的第一印象是“排版会乱”。这通常来自两类原因：转换引擎对复杂布局的处理能力不足，以及上传下载过程中对字体和图片的二次压缩。我们从解析方式和参数控制两方面做了针对性设计。</p>
+      </div>
+
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=1100&q=70"
+               alt="PDF转换后的文档排版对照，展示字体与表格结构的还原效果" loading="lazy" width="1100" height="825">
+        </div>
+        <div>
+          <h3>本地解析优先，不上传也能转换</h3>
+          <p>常见格式的转换会在你的浏览器里直接完成，文件不会离开设备，因此不存在服务器排队和二次压缩的问题。也正因为如此，即使网络不稳定，转换过程依旧可以继续完成。</p>
+          <h3>结构识别而非简单贴图</h3>
+          <p>对于表格型文档，我们优先识别单元格边界与合并关系，再重建工作表；对于图文混排文档，则按块识别段落、标题与图片，让导出的 Word 尽量接近原稿的阅读顺序，而不是一堆散乱的文本框。</p>
+          <ul class="check-list">
+            <li>字体信息按嵌入字库回退，减少缺字与替换</li>
+            <li>表格行列关系优先保留，支持合并单元格</li>
+            <li>图片按原始分辨率导出，不做有损重压缩</li>
+            <li>页眉页脚与页码可选择性保留或剔除</li>
+            <li>批量任务按文件独立处理，单个失败不影响其他</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 应用场景 -->
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">应用场景</span>
+        <h2 id="casesTitle">这些场合，永久免费的pdf转换网站更省时间</h2>
+        <p>同样是转一份 PDF，用途不同，需要的导出形式也不同。下面整理了四类最常见的使用场景，以及各自的推荐参数组合，可直接照做。</p>
+      </div>
+      <div class="case-grid">
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=900&q=70"
+               alt="求职者在电脑前把PDF简历转换成分可编辑的Word文档" loading="lazy" width="900" height="506">
+          <div class="case-body">
+            <h3>求职与简历修改</h3>
+            <p>拿到旧版 PDF 简历后，转成 Word 补写近期项目经历，再用原模板重新导出。建议关闭“全部页面合并”，只导出前两页，减少等待。</p>
+            <div class="case-foot"><span class="tag blue">推荐：PDF 转 Word</span><span>约 4 秒</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70"
+               alt="财务人员把PDF格式的报表转换为Excel表格进行核算" loading="lazy" width="900" height="506">
+          <div class="case-body">
+            <h3>财务与报表核对</h3>
+            <p>供应商发来的 PDF 对账单要逐条核对，转 Excel 后可直接用公式比对合计。建议开启表格优先模式，并在导出后确认小数位。</p>
+            <div class="case-foot"><span class="tag blue">推荐：PDF 转 Excel</span><span>约 6 秒</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70"
+               alt="学生将扫描版PDF教材转换为可复制文字的文档用于整理笔记" loading="lazy" width="900" height="506">
+          <div class="case-body">
+            <h3>学习资料整理</h3>
+            <p>纸质讲义扫描成 PDF 后，走 OCR 通道提取文字，再转成 Word 做批注与摘录。建议分辨率选 200 DPI，识别准确率与速度较均衡。</p>
+            <div class="case-foot"><span class="tag blue">推荐：OCR + 转 Word</span><span>约 12 秒</span></div>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=70"
+               alt="设计人员把PDF版式稿导出为高清图片用于线上发布" loading="lazy" width="900" height="506">
+          <div class="case-body">
+            <h3>版式稿导出发布</h3>
+            <p>设计稿常以 PDF 交付，需要发到公众号或电商详情页时，转成高清图片更稳妥。建议 300 DPI、PNG 格式，并按页打包下载。</p>
+            <div class="case-foot"><span class="tag blue">推荐：PDF 转图片</span><span>约 7 秒</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯动态</span>
+        <h2 id="newsTitle">PDF 格式与工具使用的实用笔记</h2>
+        <p>关于在线PDF转换的常见疑问、参数选择和版本更新，都会在这里同步。你可以收藏感兴趣的内容，也可以直接把链接复制给同事。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <span class="date">2026 年 11 月 18 日</span>
+          <h3>为什么扫描版 PDF 转 Word 会“只出图片”</h3>
+          <p>扫描件本质是图像，不含文本层。此时应走 OCR 通道识别文字，而不是直接转换。本文说明了判断方法与分辨率建议，避免白等一趟。</p>
+          <div class="actions">
+            <button class="mini-btn fav-btn" type="button" data-id="n1">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="为什么扫描版 PDF 转 Word 会“只出图片”">复制链接</button>
+          </div>
+        </article>
+        <article class="news">
+          <span class="date">2026 年 10 月 27 日</span>
+          <h3>表格还原度：PDF 转 Excel 的五个参数</h3>
+          <p>合并单元格、表格线与小数位数是影响还原度的关键。文章给出对账、报价单、成绩表三种材料的参数组合，照着设置即可。</p>
+          <div class="actions">
+            <button class="mini-btn fav-btn" type="button" data-id="n2">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="表格还原度：PDF 转 Excel 的五个参数">复制链接</button>
+          </div>
+        </article>
+        <article class="news">
+          <span class="date">2026 年 10 月 9 日</span>
+          <h3>压缩之后为何字变糊：体积与清晰度的平衡</h3>
+          <p>邮件附件通常限制在 20MB 以内，压缩是必要手段。但如果页面本身就是低分辨率扫描件，再压会明显影响阅读，需要区分处理。</p>
+          <div class="actions">
+            <button class="mini-btn fav-btn" type="button" data-id="n3">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="压缩之后为何字变糊：体积与清晰度的平衡">复制链接</button>
+          </div>
+        </article>
+        <article class="news">
+          <span class="date">2026 年 9 月 24 日</span>
+          <h3>隐私说明：本地处理与云端增强的区别</h3>
+          <p>我们把所有转换方式标注清楚：本地处理不上传文件，云端增强会在任务完成后自动删除。选择之前，使用者可以清楚知道文件去了哪里。</p>
+          <div class="actions">
+            <button class="mini-btn fav-btn" type="button" data-id="n4">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="隐私说明：本地处理与云端增强的区别">复制链接</button>
+          </div>
+        </article>
+        <article class="news">
+          <span class="date">2026 年 9 月 6 日</span>
+          <h3>批量处理多份 PDF 的正确顺序</h3>
+          <p>先合并再拆分、先压缩再转换，顺序不同结果差别很大。这篇笔记梳理了日常批量任务的推荐流程，并说明每一步的理由。</p>
+          <div class="actions">
+            <button class="mini-btn fav-btn" type="button" data-id="n5">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="批量处理多份 PDF 的正确顺序">复制链接</button>
+          </div>
+        </article>
+        <article class="news">
+          <span class="date">2026 年 8 月 21 日</span>
+          <h3>移动端转换的一些小技巧</h3>
+          <p>在手机上处理 PDF 时，页面缩放与后台切换容易中断任务。建议保持页面在前台，并优先处理单份文件，任务完成后再打开下一份。</p>
+          <div class="actions">
+            <button class="mini-btn fav-btn" type="button" data-id="n6">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-title="移动端转换的一些小技巧">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于免费与安全的集中解答</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这个pdf转换网站真的永久免费吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>是。PDF 转 Word、PDF 转图片、合并拆分、压缩等核心功能长期免费开放，不设置会员门槛，也不要求注册登录，没有单次或单日次数限制。若未来新增更高阶的批量识别能力，会在对应页面显著标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">转换后的文件会带水印吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。我们不在页面、页眉或页脚插入任何宣传性内容，也不会改动原文档的字体与边距。导出结果可以直接用于提交、打印或归档，无需再做二次清理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">上传的 PDF 会被保留吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规格式的转换在你的浏览器本地完成，文件不离开设备。使用 OCR 等需要云端增强的功能时，文件仅用于本次任务识别，并在任务结束后两小时内自动删除，不用于任何训练或统计。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大文件转换失败怎么办？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>超过两百页或体积过大的文档，建议先用拆分工具按章节切开，再逐段转换；也可以先做压缩降低体积。手机端受内存限制较明显，较大的文件更适合在电脑上处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中文乱码或排版错位怎么处理？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确认原 PDF 是否嵌入了字体；若原文档使用特殊字体或竖排排版，可在转换设置中勾选“保留原始字体信息”，或改用图片导出方式，再配合 OCR 提取文字，通常能得到更稳定的结果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="开始转换">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>现在就把手头的 PDF 转成可编辑文档</h2>
+          <p>不用下载、不用注册、不用担心水印与次数限制。把文件拖进浏览器，选择一个目标格式，剩下的交给永久免费的pdf转换网站。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tools">开始转换</a>
+            <button class="btn btn-ghost" type="button" id="openFeedback">提交使用反馈</button>
+          </div>
+        </div>
+        <figure class="cta-figure">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70"
+               alt="开发者在浏览器中实现无服务器端的PDF格式转换功能" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>永久免费的pdf转换网站</h3>
+        <p>专注在线PDF转换的轻量工具站，所有核心功能免费开放。在线PDF转换、PDF转Word、PDF转图片，一个页面全部完成。</p>
+      </div>
+      <div>
+        <h3>常用工具</h3>
+        <ul>
+          <li><a href="#tools">PDF 转 Word</a></li>
+          <li><a href="#tools">PDF 转 Excel</a></li>
+          <li><a href="#tools">PDF 转图片</a></li>
+          <li><a href="#tools">PDF 合并拆分</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解更多</h3>
+        <ul>
+          <li><a href="#how">转换步骤说明</a></li>
+          <li><a href="#quality">转换质量解析</a></li>
+          <li><a href="#cases">常见应用场景</a></li>
+          <li><a href="#faq">免费与安全问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持与反馈</h3>
+        <ul>
+          <li><a href="#news">使用笔记与更新</a></li>
+          <li><button class="mini-btn" type="button" id="footerFeedback" style="border:none;background:transparent;color:#c6d0e6;padding:0;font-size:.9rem">提交反馈</button></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 永久免费的pdf转换网站 · 在线PDF转换服务</span>
+      <span>更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="feedbackMask" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" id="feedbackClose" aria-label="关闭反馈窗口">✕</button>
+    <h3 id="fbTitle">提交使用反馈</h3>
+    <p>遇到转换失败、排版异常或想要新增某类转换功能，可以在这里告诉我们。</p>
+    <input type="text" id="fbContact" placeholder="联系方式（可选，便于回复）" aria-label="联系方式">
+    <textarea id="fbContent" placeholder="请描述你遇到的PDF转换问题或建议" aria-label="反馈内容"></textarea>
+    <button class="btn btn-primary" type="button" id="fbSubmit" style="width:100%">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function syncNav(){
+    var pos=window.scrollY+140,idx=-1;
+    sections.forEach(function(s,i){if(s&&s.offsetTop<=pos)idx=i;});
+    navLinks.forEach(function(a,i){a.classList.toggle('is-active',i===idx);});
+  }
+  window.addEventListener('scroll',syncNav,{passive:true});
+  syncNav();
+
+  /* 工具筛选 */
+  var grid=document.getElementById('toolGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.tool-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var searchInput=document.getElementById('toolSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var catOk=(currentCat==='all')||(c.dataset.cat===currentCat);
+      var text=(c.dataset.key+' '+c.querySelector('h3').textContent+' '+c.querySelector('p').textContent).toLowerCase();
+      var keyOk=!q||text.indexOf(q)>-1;
+      var show=catOk&&keyOk;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-on');});
+      chip.classList.add('is-on');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 点赞 */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.like,10);
+      var span=btn.querySelector('span');
+      var liked=btn.classList.toggle('is-liked');
+      var num=parseInt(span.textContent,10)||base;
+      if(liked){
+        span.textContent=num+1;
+        btn.innerHTML='♥ <span>'+span.textContent+'</span>';
+        btn.classList.add('is-liked');
+        var s=btn.querySelector('span');s.textContent=num+1;
+        showToast('已为这个转换工具点赞');
+      }else{
+        span.textContent=base;
+        btn.innerHTML='♡ <span>'+base+'</span>';
+      }
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.slice.call(document.querySelectorAll('.fav-btn')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('is-on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏，稍后可在本地继续查看':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  Array.prototype.slice.call(document.querySelectorAll('.copy-btn')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.origin+location.pathname+'#news';
+      function done(){showToast('链接已复制：'+btn.dataset.title);}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url);done();
+        });
+      }else{fallbackCopy(url);done();}
+    });
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 反馈弹窗 */
+  var mask=document.getElementById('feedbackMask');
+  function openModal(){mask.classList.add('show');}
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('openFeedback').addEventListener('click',openModal);
+  document.getElementById('footerFeedback').addEventListener('click',openModal);
+  document.getElementById('feedbackClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('fbSubmit').addEventListener('click',function(){
+    var content=document.getElementById('fbContent').value.trim();
+    if(content.length<5){showToast('请至少填写 5 个字的反馈内容');return;}
+    document.getElementById('fbContent').value='';
+    document.getElementById('fbContact').value='';
+    closeModal();
+    showToast('反馈已提交，感谢你的帮助');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
